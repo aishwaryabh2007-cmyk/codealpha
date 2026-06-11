@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🛍️ My E-Commerce Store</h1>
+
+        <div class="nav-links">
+            <a href="login.html" class="cart-btn">Login</a>
+            <a href="register.html" class="cart-btn">Register</a>
+            <a href="cart.html" class="cart-btn">🛒 Cart</a>
+            <a href="wishlist.html" class="cart-btn">❤️ Wishlist</a>
+            <a href="orders.html" class="cart-btn">📦 Orders</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>🔥 Big Summer Sale</h2>
+        <p>Up to 50% Off On Electronics</p>
+    </section>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search products..."
+            onkeyup="searchProducts()"
+        >
+    </div>
+
+    <!-- Products -->
+    <div id="products"></div>
+
+    <!-- About Us -->
+    <section class="hero">
+        <h2>About Our Store</h2>
+        <p>
+            Welcome to My E-Commerce Store. We provide quality electronic
+            products at affordable prices with a smooth shopping experience.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My E-Commerce Store</p>
+        <p>Developed by Aishwarya BH</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
